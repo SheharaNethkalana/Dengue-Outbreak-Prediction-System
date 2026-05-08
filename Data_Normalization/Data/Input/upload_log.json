@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2026-04-08 23:01:28",
+    "filename": "Dengue Data Appending and Reminders - Dengue Data Appending and Reminders.csv",
+    "rows": 26,
+    "weeks": [
+      "2026.05.01 - 2026.05.07"
+    ],
+    "uploaded_by": "admin"
+  },
+  {
+    "timestamp": "2026-04-08 23:05:43",
+    "filename": "dengue_upload_template (1).csv",
+    "rows": 26,
+    "weeks": [
+      "2025.03.22 - 2025.03.28"
+    ],
+    "uploaded_by": "admin"
+  },
+  {
+    "timestamp": "2026-04-08 23:10:49",
+    "filename": "Dengue Data Appending and Reminders - Dengue Data Appending and Reminders.csv",
+    "rows": 26,
+    "weeks": [
+      "2026.05.01 - 2026.05.07"
+    ],
+    "uploaded_by": "admin"
+  },
+  {
+    "timestamp": "2026-04-08 23:10:56",
+    "filename": "Dengue Data Appending and Reminders - Dengue Data Appending and Reminders.csv",
+    "rows": 26,
+    "weeks": [
+      "2026.05.01 - 2026.05.07"
+    ],
+    "uploaded_by": "admin"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "Name": "Dengue_Extraction",
+  "ProjectType": "Process",
+  "Description": "Extracting data from medical reports",
+  "MainFile": "Main.xaml"
+}
